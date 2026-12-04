@@ -6,9 +6,10 @@ by <b>1tordroid (Tordroid Universal Labs)</b> · Current version: <b>0.1.0-beta.
 
 <p align="center">
 <a href="https://github.com/1tordroid/dialer-port-releases/releases/latest"><b>⬇ Download (latest release)</b></a> ·
-<a href="https://tordroid.com/dialer-port/">Website</a> ·
+<a href="https://dialer.tordroid.com/">Website</a> ·
 <a href="https://t.me/Dialer_Port">Telegram</a>
 </p>
+<p align="center"><a href="https://github.com/1tordroid/dialer-port-releases/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/1tordroid/dialer-port-releases/total?label=downloads&color=6e79f0"></a></p>
 
 Dialer Port is a root module (KernelSU / KernelSU-Next / SukiSU / APatch / Magisk) that brings the ColorOS 17 Phone, Contacts, in-call screen and call recording to your phone and sets itself as the default Phone app.
 
@@ -91,4 +92,4 @@ Please do **NOT** install the public version; only the test version installed af
 
 
 ---
-Website: https://tordroid.com/dialer-port/ · Telegram: https://t.me/Dialer_Port · © 1tordroid (Tordroid Universal Labs)
+Website: https://dialer.tordroid.com/ · Telegram: https://t.me/Dialer_Port · © 1tordroid (Tordroid Universal Labs)

@@ -91,5 +91,17 @@ Please do **NOT** install the public version; only the test version installed af
 🙏 Your help only counts, and Docalto can only pass Google Play Console review, if you tap **Become a tester** and download the TEST (testing) version. Please don't tap **Install** on the public version.
 
 
+## More from Tordroid
+
+- [Docalto](https://docalto.tordroid.com/): offline PDF editor, scanner and converter
+- [Droid Stream](https://droidstream.tordroid.com/): media app for phones and tablets
+- [Droid Stream TV](https://droidstream.tordroid.com/tv/): media app for Android TV, Google TV and Fire TV
+- [CleanYourTV](https://cleanyourtv.tordroid.com/): clean home screen for Google TV
+- [Remote Mapper](https://tordroid.com/remote-mapper/): choose what a TV remote button opens
+- [OmniTor](https://omnitor.tordroid.com/): AI gateway on your phone
+- [Tordroid Plus](https://tordroid.com/plus/): family drive app, invite only
+
+All apps: [tordroid.com](https://tordroid.com/)
+
 ---
 Website: https://dialer.tordroid.com/ · Telegram: https://t.me/Dialer_Port · © 1tordroid (Tordroid Universal Labs)

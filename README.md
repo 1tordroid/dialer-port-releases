@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/dialer-port-releases/releases/tag/v0.1.0-beta.24.2"><img src="https://img.shields.io/badge/version-0.1.0--beta.24.2-e9c46a?style=flat&labelColor=15181e" alt="Version 0.1.0-beta.24.2"></a>
-  <img src="https://img.shields.io/badge/tested-OnePlus%2012%20%C2%B7%20DerpFest%2017-5fd38d?style=flat&labelColor=15181e" alt="Tested on OnePlus 12 with DerpFest 17">
+  <a href="https://github.com/1tordroid/dialer-port-releases/releases/tag/v0.1.0-beta.24.2"><img src="https://tordroid.com/b/version-0.1.0--beta.24.2-e9c46a?style=flat&labelColor=15181e" alt="Version 0.1.0-beta.24.2"></a>
+  <img src="https://tordroid.com/b/tested-OnePlus%2012%20%C2%B7%20DerpFest%2017-5fd38d?style=flat&labelColor=15181e" alt="Tested on OnePlus 12 with DerpFest 17">
   <a href="https://github.com/1tordroid/dialer-port-releases/releases"><img src="https://tordroid.com/badge/dialer-port.svg" alt="Downloads till date"></a>
-  <a href="https://t.me/Dialer_Port"><img src="https://img.shields.io/badge/Telegram-support-29a9eb?style=flat&labelColor=15181e" alt="Support on Telegram"></a>
+  <a href="https://t.me/Dialer_Port"><img src="https://tordroid.com/b/Telegram-support-29a9eb?style=flat&labelColor=15181e" alt="Support on Telegram"></a>
 </p>
 
 <p align="center">

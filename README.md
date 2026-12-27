@@ -1,25 +1,38 @@
-<p align="center"><img src="logo.png" width="128" alt="Dialer Port logo"></p>
-
-<h1 align="center">Dialer Port</h1>
-<p align="center"><b>ColorOS 17 Phone, Contacts, in-call screen and call recording for your OnePlus</b><br>
-by <b>1tordroid (Tordroid Universal Labs)</b> · Current version: <b>0.1.0-beta.24.2</b></p>
+<p align="center">
+  <a href="https://dialer.tordroid.com/"><img src="screenshots/banner.webp" width="100%" alt="Dialer Port by Tordroid: the ColorOS 17 phone app for your OnePlus, with call recording. On the right, an incoming call and a call being recorded."></a>
+</p>
 
 <p align="center">
-<a href="https://github.com/1tordroid/dialer-port-releases/releases/latest"><b>⬇ Download (latest release)</b></a> ·
-<a href="https://dialer.tordroid.com/">Website</a> ·
-<a href="https://t.me/Dialer_Port">Telegram</a>
+  <a href="https://github.com/1tordroid/dialer-port-releases/releases/tag/v0.1.0-beta.24.2"><img src="https://img.shields.io/badge/version-0.1.0--beta.24.2-e9c46a?style=flat&labelColor=15181e" alt="Version 0.1.0-beta.24.2"></a>
+  <img src="https://img.shields.io/badge/tested-OnePlus%2012%20%C2%B7%20DerpFest%2017-5fd38d?style=flat&labelColor=15181e" alt="Tested on OnePlus 12 with DerpFest 17">
+  <a href="https://github.com/1tordroid/dialer-port-releases/releases"><img src="https://tordroid.com/badge/dialer-port.svg" alt="Downloads till date"></a>
+  <a href="https://t.me/Dialer_Port"><img src="https://img.shields.io/badge/Telegram-support-29a9eb?style=flat&labelColor=15181e" alt="Support on Telegram"></a>
 </p>
-<p align="center"><a href="https://github.com/1tordroid/dialer-port-releases/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/1tordroid/dialer-port-releases/total?label=downloads&color=6e79f0"></a></p>
+
+<p align="center">
+  <a href="https://github.com/1tordroid/dialer-port-releases/releases/tag/v0.1.0-beta.24.2"><b>Download</b></a> ·
+  <a href="#install">Install</a> ·
+  <a href="#device--rom-status">Will it work on my phone?</a> ·
+  <a href="#uninstall">Uninstall</a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="https://dialer.tordroid.com/">Website</a> ·
+  <a href="https://t.me/Dialer_Port">Telegram</a>
+</p>
 
 Dialer Port is a root module (KernelSU / KernelSU-Next / SukiSU / APatch / Magisk) that brings the ColorOS 17 Phone, Contacts, in-call screen and call recording to your phone and sets itself as the default Phone app.
 
-## Screenshots
+## What makes it different
 
-| Dial pad | Incoming (unlocked) | Incoming (locked) | In call + recording |
-|---|---|---|---|
-| <img src="screenshots/dialer-keypad.png" width="200"> | <img src="screenshots/incoming-popup.png" width="200"> | <img src="screenshots/incoming-locked.png" width="200"> | <img src="screenshots/in-call.png" width="200"> |
+|  |  |
+|---|---|
+| ![The ColorOS dial pad: big keys, with Calls and Contacts right below](screenshots/keypad.webp) | ![Answer from any screen: when the phone is unlocked, the call shows on top](screenshots/popup.webp) |
+| ![Record the call: one tap, and the time runs below it](screenshots/record.webp) | ![Works on the lock screen: answer, decline, or send an SMS reply](screenshots/locked.webp) |
 
-<sub>Screenshots use a test call (555 number); no real contacts or call history are shown.</sub>
+- **One module, four parts:** Phone, Contacts, the in-call screen and call recording come together.
+- **It sets itself up** as the default Phone app, and gives your old one back when you remove it.
+- **It looks after the phone:** if the phone fails to start a few times, the module turns itself off.
+
+<sub>Real screens with a test call (555 number); no real contacts or call history are shown.</sub>
 
 ## Device / ROM status
 
@@ -40,7 +53,7 @@ Dialer Port is a root module (KernelSU / KernelSU-Next / SukiSU / APatch / Magis
 
 ## Install
 
-1. Download `op12-oplus-dialer-coloros17-in-ksu.zip` from the [latest release](https://github.com/1tordroid/dialer-port-releases/releases/latest) and check its SHA-256 against `SHA256SUMS.txt`.
+1. Download `op12-oplus-dialer-coloros17-in-ksu.zip` from the [latest release](https://github.com/1tordroid/dialer-port-releases/releases/tag/v0.1.0-beta.24.2) and check its SHA-256 against `SHA256SUMS.txt`.
 2. Flash it in your root manager (not in recovery), then reboot.
 3. **First setup needs internet once.** Until then your current Phone app keeps working. When the module says "Activated — reboot once", reboot again.
 4. Dialer Port then becomes the default Phone app automatically (Settings → Apps → Default apps → Phone).

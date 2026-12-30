@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://dialer.tordroid.com/"><img src="screenshots/banner.webp" width="100%" alt="Dialer Port by Tordroid: the ColorOS 17 phone app for your OnePlus, with call recording. On the right, an incoming call and a call being recorded."></a>
+  <a href="https://dialer.tordroid.com/"><img src="screenshots/overview.webp" width="100%" alt="Dialer Port at a glance: the ColorOS 17 dial pad, answer from any app or the lock screen, record with one tap, tested on OnePlus 12"></a>
 </p>
 
 <p align="center">
